@@ -1,0 +1,5 @@
+[
+  { "id": "small", "label": "S" },
+  { "id": "medium", "label": "M" },
+  { "id": "large", "label": "L" }
+]
